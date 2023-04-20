@@ -1,0 +1,3 @@
+Hola, este año hemos conformado un grupo nuevo de 9 integrantes de distintas comisiones (2,3,4). De los 9 participantes, 4 venimos trabajando en el proyecto elegido (Padel Club).
+ Desde que se conformó el grupo, se realizó el 12 de abril una reunión por medio de "Discord" en dónde estaba presente la mayoría, allí nos conocimos, indagamos un poco de nuestros tiempo libre para tener una mejor organización y también se decidió en que proyecto vamos a trabajar. Si bien no estaban todos presentes, pero nos mantemos informados por medio de un grupo creado en whatsApp.
+ 
